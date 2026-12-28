@@ -8,7 +8,7 @@ Scientifically led by **Eng. Mohammad Mehdi Taghavi** · [biomedtrain.com](https
 
 ---
 
-## Live Printable 1-Page OEM-Verified Reference Cards (Zero Signup)
+## Live Printable 1-Page OEM Manual-Referenced (Independent) Reference Cards (Zero Signup)
 
 | Reference | Device / Standard | Key Verification Check | Free Card Link |
 | :--- | :--- | :--- | :--- |
@@ -52,3 +52,6 @@ Scientifically led by **Eng. Mohammad Mehdi Taghavi** · [biomedtrain.com](https
 ---
 
 *Licensed strictly for educational reference by clinical engineers, BMETs, biomedical students, ICU nurses, respiratory therapists, and critical care physicians. No proprietary OEM PDFs are redistributed in this repository.*
+
+---
+*Independent educational reference by BiomedTrain. No manufacturer affiliation or endorsement. Always follow official OEM Operator/Service Manuals and institutional clinical protocols.*
